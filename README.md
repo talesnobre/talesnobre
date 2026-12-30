@@ -1,13 +1,12 @@
 <h1 align="center">Hello! <br> I'm Tales Nobre <br> Welcome to my GitHub!</h1>
-<p align="center">Data Science | AI | NLP</p>
+<p align="center">Data Scientist Jr. @ Dharma-Ai &nbsp;|&nbsp; Data Science &amp; AI (UFPB) &nbsp;|&nbsp; NLP &amp; LLMs</p>
 <hr>
 
 <h3 align="center">About Me</h3>
 
-<p align="left">😄 Hi! I'm <b>Tales</b>, a Data Science and Artificial Intelligence undergraduate at Universidade Federal da Paraíba (UFPB) in Brazil.
-I'm <b>Brazilian</b> and was born in <b>João Pessoa</b>.</p>
+<p align="left">😄 Hi! I'm <b>Tales</b>, a <b>Brazilian</b> Data Scientist born in <b>João Pessoa</b> and trained in Data Science and Artificial Intelligence at Universidade Federal da Paraíba (UFPB).</p>
 
-<p align="left">💻 I love Data Science, Machine Learning and Deep Learning. I specialize in NLP (Natural Language Processing), and I'm also interested in Computer Vision (CV) and Reinforcement Learning.</p>
+<p align="left">💻 I work with Data Science, Machine Learning, and Deep Learning — with a strong focus on <b>NLP (Natural Language Processing)</b> and <b>LLMs/LLMOps</b>, plus growing interest in Computer Vision and Generative AI.</p>
 
 <hr>
 
@@ -23,17 +22,27 @@ I'm <b>Brazilian</b> and was born in <b>João Pessoa</b>.</p>
 
 <p align="left"><a href="https://tce.pb.gov.br/">TCE-PB</a>: Full Stack Web Developer Intern (May 2022 - Jun 2023) - <a href="https://turmalina.tcepb.tc.br/turmalina/mapleaf">Turmalina</a></p>
 
-<p align="left">Researcher at <a href="https://aria.ci.ufpb.br/en/">ARIA</a> (ARtificial Intelligence Applications laboratory).</p>
+<p align="left">Researcher at <a href="https://aria.ci.ufpb.br/">ARIA</a> (Artificial Intelligence Applications Laboratory - UFPB).</p>
 
 <p align="left">Former President at <a href="https://tail-tech.com/">TAIL</a> (Technology and Artificial Intelligence League).</p>
 
 <hr>
 
+## 🚀 Featured Projects
+
+- **[ArquiteturAI](https://github.com/talesnobre/ArquiteturAI)** — Streamlit validator & ML models (Decision Tree / Random Forest) for predicting daylight illuminance (UDI).
+- **[FilosofIA](https://github.com/talesnobre/FilosofIA)** — PyTorch + Streamlit NLP classifier predicting which classic philosopher best matches a quote.
+- **[MusicGen](https://github.com/talesnobre/MusicGen)** — Text-to-Music and melody-conditioning experiments using Meta AI's MusicGen.
+- **[ufpb-cdia](https://github.com/talesnobre/ufpb-cdia)** — Unified monorepo with 14 coursework projects and implementations from UFPB's Data Science & AI degree.
+- **[neural_networks_book.py](https://github.com/talesnobre/neural_networks_book.py)** — Visual deep learning & neural network notebooks in Portuguese.
+
+---
+
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/talesnobre)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/talesnobre)
-[![Portfolio](https://img.shields.io/badge/Resume-%230d1117.svg?logo=githubpages&logoColor=white)](https://talesnobre.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-%230d1117.svg?logo=githubpages&logoColor=white)](https://talesnobre.github.io/)
 
 ## 💻 Tech Stack
 
@@ -57,8 +66,10 @@ I'm <b>Brazilian</b> and was born in <b>João Pessoa</b>.</p>
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" height="195px" src="https://github-readme-stats-sigma-five.vercel.app/api?username=talesnobre&show_icons=true&count_private=true&hide_border=true&title_color=ff91a4&icon_color=ff91a4&text_color=c9d1d9&bg_color=0d1117" alt="Tales Nobre GitHub stats" />
-  <img width="41%" height="195px" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=talesnobre&layout=compact&hide_border=true&title_color=ff91a4&text_color=ff91a4&bg_color=0d1117" alt="Tales Nobre top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=talesnobre&theme=github_dark" alt="Tales Nobre GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=talesnobre&theme=github_dark" alt="Tales Nobre top languages" />
+  <br />
+  <img height="180" src="https://streak-stats.demolab.com/?user=talesnobre&hide_border=true&background=0d1117&ring=ff91a4&fire=ff91a4&currStreakLabel=ff91a4&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Tales Nobre GitHub streak" />
 </div>
 
 <h3 align="center">📬 How to Contact Me</h3>
@@ -70,4 +81,6 @@ I'm <b>Brazilian</b> and was born in <b>João Pessoa</b>.</p>
 </p>
 
 ---
-[![Profile views](https://visitcount.itsvg.in/api?id=talesnobre&icon=6&color=4)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=talesnobre&color=ff91a4&style=flat-square&label=Profile+Views" alt="Profile views" />
+</p>
