@@ -30,11 +30,10 @@
 
 ## 🚀 Featured Projects
 
-- **[ArquiteturAI](https://github.com/talesnobre/ArquiteturAI)** — Streamlit validator & ML models (Decision Tree / Random Forest) for predicting daylight illuminance (UDI).
+- **[DescoBERTo](https://github.com/talesnobre/DescoBERTo)** — Multi-label BERT classifier for offensive language and hate speech detection in Brazilian Portuguese (OLID-BR & ToLD-BR).
+- **[AIpp](https://github.com/talesnobre/AIpp)** — NLP sentiment analysis dashboard in Streamlit for app reviews (TAIL-UFPB).
 - **[FilosofIA](https://github.com/talesnobre/FilosofIA)** — PyTorch + Streamlit NLP classifier predicting which classic philosopher best matches a quote.
-- **[MusicGen](https://github.com/talesnobre/MusicGen)** — Text-to-Music and melody-conditioning experiments using Meta AI's MusicGen.
 - **[ufpb-cdia](https://github.com/talesnobre/ufpb-cdia)** — Unified monorepo with 14 coursework projects and implementations from UFPB's Data Science & AI degree.
-- **[neural_networks_book.py](https://github.com/talesnobre/neural_networks_book.py)** — Visual deep learning & neural network notebooks in Portuguese.
 
 ---
 
